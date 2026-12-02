@@ -89,7 +89,7 @@ The dashboard presents revenue, profit, order performance and product trends thr
 
 | Monthly revenue trend | Correlation heatmap |
 |---|---|
-| ![Monthly revenue](Screenshots/Monthly_Sales_Trend.png) | ![Correlation](Screenshots/Correlation_Heatmap.png) |
+| | ![Monthly revenue](Screenshots/Monthly%20Revenue%20Trend.png) | ![Correlation](Screenshots/Correlation%20Matrix.png) |
 
 | Model evaluation | Actual versus predicted profit |
 |---|---|
