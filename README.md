@@ -83,7 +83,7 @@ These are saved held-out test results, not classification accuracy. Because prof
 
 The dashboard presents revenue, profit, order performance and product trends through interactive charts, KPI cards and slicers.
 
-![Power BI dashboard](Screenshots/PowerBI_Dashboard.png)
+![Power BI dashboard]("![Power BI Dashboard](Screenshots/Power%20BI%20Dashboard.png)")
 
 ## Selected project visuals
 
