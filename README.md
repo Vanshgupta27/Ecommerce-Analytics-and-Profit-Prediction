@@ -87,13 +87,9 @@ The dashboard presents revenue, profit, order performance and product trends thr
 
 ## Selected project visuals
 
-| Monthly revenue trend | Correlation heatmap |
-|---|---|
-| | ![Monthly revenue](Screenshots/Monthly%20Revenue%20Trend.png) | ![Correlation](Screenshots/Correlation%20Matrix.png) |
-
 | Model evaluation | Actual versus predicted profit |
 |---|---|
-| ![Model results](Screenshots/ML_Model_Results.png) | ![Predictions](Screenshots/Actual_vs_Predicted.png) |
+| ![Model results](Screenshots/ML%20Model%20Results.png) | ![Predictions](Screenshots/Actual%20VS%20Predicted%20Profit.png) |
 
 ## Repository structure
 
